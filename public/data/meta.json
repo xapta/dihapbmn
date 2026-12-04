@@ -1,7 +1,15 @@
 {
-  "terakhir": "2026-12-04T05:22",
-  "catatan": "Tidak ada peraturan baru yang relevan. JDIH LKPP tidak dapat dijangkau",
+  "terakhir": "2026-12-04T18:42",
+  "catatan": "1 peraturan baru ditambahkan",
   "riwayat": [
+    {
+      "waktu": "2026-12-04T18:42",
+      "baru": 1,
+      "catatan": "1 peraturan baru ditambahkan",
+      "ditambahkan": [
+        "kep-lkpp-125-2026"
+      ]
+    },
     {
       "waktu": "2026-12-04T05:22",
       "baru": 0,
