@@ -1,7 +1,16 @@
 {
-  "terakhir": "2026-12-12T19:30",
-  "catatan": "Tidak ada peraturan baru yang relevan",
+  "terakhir": "2026-12-13T17:19",
+  "catatan": "2 peraturan baru ditambahkan",
   "riwayat": [
+    {
+      "waktu": "2026-12-13T17:19",
+      "baru": 2,
+      "catatan": "2 peraturan baru ditambahkan",
+      "ditambahkan": [
+        "kep-lkpp-133-2026",
+        "kep-lkpp-132-2026"
+      ]
+    },
     {
       "waktu": "2026-12-12T19:30",
       "baru": 0,
