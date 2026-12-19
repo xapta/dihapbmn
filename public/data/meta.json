@@ -1,7 +1,13 @@
 {
-  "terakhir": "2026-12-18T09:49",
-  "catatan": "Tidak ada peraturan baru yang relevan. JDIH Kemenkeu tidak dapat dijangkau. JDIH LKPP tidak dapat dijangkau",
+  "terakhir": "2026-12-19T09:39",
+  "catatan": "Tidak ada peraturan baru yang relevan",
   "riwayat": [
+    {
+      "waktu": "2026-12-19T09:39",
+      "baru": 0,
+      "catatan": "Tidak ada peraturan baru yang relevan",
+      "ditambahkan": []
+    },
     {
       "waktu": "2026-12-18T09:49",
       "baru": 0,
@@ -215,15 +221,6 @@
       "baru": 0,
       "catatan": "Tidak ada peraturan baru yang relevan",
       "ditambahkan": []
-    },
-    {
-      "waktu": "2026-11-22T21:20",
-      "baru": 2,
-      "catatan": "2 peraturan baru ditambahkan",
-      "ditambahkan": [
-        "pmk-78-2026",
-        "pmk-72-2026"
-      ]
     }
   ]
 }
