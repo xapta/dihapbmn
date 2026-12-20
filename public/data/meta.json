@@ -1,7 +1,13 @@
 {
-  "terakhir": "2026-12-19T09:39",
+  "terakhir": "2026-12-20T09:22",
   "catatan": "Tidak ada peraturan baru yang relevan",
   "riwayat": [
+    {
+      "waktu": "2026-12-20T09:22",
+      "baru": 0,
+      "catatan": "Tidak ada peraturan baru yang relevan",
+      "ditambahkan": []
+    },
     {
       "waktu": "2026-12-19T09:39",
       "baru": 0,
@@ -215,12 +221,6 @@
       "ditambahkan": [
         "lainnya-0-2026"
       ]
-    },
-    {
-      "waktu": "2026-11-22T21:36",
-      "baru": 0,
-      "catatan": "Tidak ada peraturan baru yang relevan",
-      "ditambahkan": []
     }
   ]
 }
