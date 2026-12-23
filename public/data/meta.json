@@ -1,7 +1,13 @@
 {
-  "terakhir": "2026-12-22T11:15",
-  "catatan": "4 peraturan baru ditambahkan",
+  "terakhir": "2026-12-23T10:40",
+  "catatan": "Tidak ada peraturan baru yang relevan",
   "riwayat": [
+    {
+      "waktu": "2026-12-23T10:40",
+      "baru": 0,
+      "catatan": "Tidak ada peraturan baru yang relevan",
+      "ditambahkan": []
+    },
     {
       "waktu": "2026-12-22T11:15",
       "baru": 4,
@@ -216,12 +222,6 @@
         "kep-lkpp-115-2026",
         "peraturan-kepala-lkpp-2-2018"
       ]
-    },
-    {
-      "waktu": "2026-11-23T11:05",
-      "baru": 0,
-      "catatan": "Tidak ada peraturan baru yang relevan",
-      "ditambahkan": []
     }
   ]
 }
