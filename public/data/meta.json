@@ -1,7 +1,16 @@
 {
-  "terakhir": "2026-12-23T10:40",
-  "catatan": "Tidak ada peraturan baru yang relevan",
+  "terakhir": "2026-12-24T10:44",
+  "catatan": "2 peraturan baru ditambahkan",
   "riwayat": [
+    {
+      "waktu": "2026-12-24T10:44",
+      "baru": 2,
+      "catatan": "2 peraturan baru ditambahkan",
+      "ditambahkan": [
+        "pmk-93-2026",
+        "uu-26-2026"
+      ]
+    },
     {
       "waktu": "2026-12-23T10:40",
       "baru": 0,
@@ -207,20 +216,6 @@
       "catatan": "1 peraturan baru ditambahkan",
       "ditambahkan": [
         "lkpp-5-2025"
-      ]
-    },
-    {
-      "waktu": "2026-11-24T14:20",
-      "baru": 7,
-      "catatan": "7 peraturan baru ditambahkan. JDIH Kemenkeu tidak dapat dijangkau",
-      "ditambahkan": [
-        "perpres-17-2023",
-        "perpres-93-2022",
-        "kep-lkpp-121-2026",
-        "kep-lkpp-117-2026",
-        "kep-lkpp-116-2026",
-        "kep-lkpp-115-2026",
-        "peraturan-kepala-lkpp-2-2018"
       ]
     }
   ]
