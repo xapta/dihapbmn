@@ -1,7 +1,13 @@
 {
-  "terakhir": "2026-12-25T10:24",
+  "terakhir": "2026-12-26T10:23",
   "catatan": "Tidak ada peraturan baru yang relevan",
   "riwayat": [
+    {
+      "waktu": "2026-12-26T10:23",
+      "baru": 0,
+      "catatan": "Tidak ada peraturan baru yang relevan",
+      "ditambahkan": []
+    },
     {
       "waktu": "2026-12-25T10:24",
       "baru": 0,
@@ -205,15 +211,6 @@
         "se-lkpp-2-2026",
         "se-lkpp-1-2026",
         "se-lkpp-4-2025"
-      ]
-    },
-    {
-      "waktu": "2026-11-26T12:29",
-      "baru": 2,
-      "catatan": "2 peraturan baru ditambahkan",
-      "ditambahkan": [
-        "lkpp-3-2017",
-        "lkpp-2-2017"
       ]
     }
   ]
